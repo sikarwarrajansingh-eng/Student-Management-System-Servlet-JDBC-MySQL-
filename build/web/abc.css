@@ -1,0 +1,72 @@
+body {
+    background-image: url('bg.png');
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+}
+
+#mymenu {
+    background: rgba(0, 0, 0, 0.7);
+    text-align: center;
+    padding: 10px 0;
+    width: 100%;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+#mymenu ul {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+#mymenu ul li {
+    display: inline-block;
+    padding: 10px 25px;
+    transition: 0.3s;
+}
+
+#mymenu ul li a {
+    color: white !important;
+    text-decoration: none !important;
+    font-size: 24px !important;
+    font-weight: bold!important;
+
+}
+
+#mymenu ul li:hover {
+    background-color: red;
+    border-radius: 8px;
+}
+
+table {
+    margin: 50px auto;
+    background: rgba(0, 0, 0, 0.6);
+    color: white;
+    box-shadow: 0px 0px 15px cyan;
+    border-collapse: collapse;
+}
+
+.B {
+    background: linear-gradient(red, blue);
+    color: white;
+    padding: 10px 20px;
+    border-radius: 20px 0px 20px 0px;
+    border: none;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+.B:hover {
+    background: linear-gradient(blue, red);
+    border-radius: 0px 20px 0px 20px;
+    transition: 0.4s;
+}
+
+#A {
+    border-radius: 20px;
+}
