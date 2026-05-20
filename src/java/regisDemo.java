@@ -37,7 +37,7 @@ if(!s3.matches("\\d{10}"))
    out.println("Password must be 6+ chars, 1 uppercase, 1 number, 1 special character");
     return;
    }
-
+   
 out.println("<html>");
 out.println("<body>");
 

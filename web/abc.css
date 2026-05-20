@@ -39,30 +39,35 @@ body {
 }
 
 #mymenu ul li:hover {
-    background-color: red;
-    border-radius: 8px;
+    background-color: deepskyblue;
+    border-radius: 15px;
 }
 
 table {
     margin: 50px auto;
     background: rgba(0, 0, 0, 0.6);
-    color: white;
+    color: whitesmoke;
     box-shadow: 0px 0px 15px cyan;
-    border-collapse: collapse;
+    border-radius: 15px;
+    padding:25px;
+    backdrop-filter:blur(5px);
+    
 }
 
 .B {
-    background: linear-gradient(red, blue);
+    background: linear-gradient(cyan);
     color: white;
     padding: 10px 20px;
     border-radius: 20px 0px 20px 0px;
     border: none;
     cursor: pointer;
     font-size: 16px;
+    font-weight: bold;
+    transition:0.4s;
 }
 
 .B:hover {
-    background: linear-gradient(blue, red);
+    background: linear-gradient(cyan);
     border-radius: 0px 20px 0px 20px;
     transition: 0.4s;
 }
