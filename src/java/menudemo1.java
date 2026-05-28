@@ -9,6 +9,10 @@ public class menudemo1 extends HttpServlet
     {
 PrintWriter out=response.getWriter();
 //Cookie ck[]=request.getCookies();
+
+    response.setHeader("Cache-Control", "no-cache, no-store, must-revalidate");
+    response.setHeader("Pragma", "no-cache");
+    response.setDateHeader("Expires", 0);
 HttpSession session=request.getSession();
 String s1=(String)session.getAttribute("un");
 if(s1!=null)

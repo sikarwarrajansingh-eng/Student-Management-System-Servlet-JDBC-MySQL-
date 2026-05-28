@@ -11,6 +11,9 @@ public class showallDemo extends HttpServlet
     {
 PrintWriter out=response.getWriter();
 
+    response.setHeader("Cache-Control", "no-cache, no-store, must-revalidate");
+    response.setHeader("Pragma", "no-cache");
+    response.setDateHeader("Expires", 0);
 HttpSession session=request.getSession();
 String user=(String)session.getAttribute("un");
 if(user==null)
@@ -50,7 +53,7 @@ Connection con=DriverManager.getConnection("jdbc:mysql:///prj1","root","root");
 
 Statement st=con.createStatement();
 
-ResultSet rs=st.executeQuery("select * from ins ");
+ResultSet rs=st.executeQuery("select * from ins ORDER BY ROLLNO ASC");
 
 out.println("<center>");
 

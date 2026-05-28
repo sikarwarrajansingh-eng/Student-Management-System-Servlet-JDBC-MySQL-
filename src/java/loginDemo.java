@@ -14,7 +14,7 @@ public class loginDemo extends HttpServlet {
         out.println("<html><body>");
         try {
             Class.forName("com.mysql.cj.jdbc.Driver");
-            Connection con = DriverManager.getConnection("jdbc:mysql://localhost:3306/prj1", "root", "root");
+            Connection con = DriverManager.getConnection("jdbc:mysql:///prj1", "root", "root");
             Statement st = con.createStatement();
             ResultSet rs = st.executeQuery("select * from regis where UNAME='" + s1 + "' AND UPASS='" + s2 + "'");
 
